@@ -71,7 +71,7 @@ To deliver reliable, scalable, and high-performance software solutions that help
 ## 📬 Get in Touch
 
 📍 India  
-📧 Email: info@meimaisoftware.com  
+📧 Email: contact@memai.in  
 🌐 Website: Coming Soon  
 
 ---
